@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: api-code-helper
+langchain4j:
+  community:
+    dashscope:
+      chat-model:
+        model-name: qwen-max
+        api-key: sk-65542149efb3409e817c790cfbf0273f
